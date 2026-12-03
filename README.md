@@ -12,7 +12,7 @@ All experimental data files are provided in the `data` directory.
 1. diode_current.ipynb - processes diode power vs current measurements - requires `data.xlsx` in the workdir. Produces figure 2 
 2. laser_current.ipynb - processes laser power vs current measurements - requires `data.xlsx` in workdir. Produces figure 3
 3. laser_temp.ipynb - processes laser power vs diode temperature measurements - requires `data.xlsx` in workdir. Produces figure 4
-4. TEM.ipynb - processes TEM images (results are from NNLS fit attempt) - requires `TEM?0.bmp` images in workdir. Produces figures 5,6,7,8,13,14
+4. TEM.ipynb - processes TEM images (results are from NNLS fit attempt) - requires `TEM?0.bmp` images in workdir. Produces figures 5,6,7,8,13,14 and table 1.
 5. FWHM.ipynb - processes pulse recordings into FWHM vs current graph - requires `PULSE?.csv` files in workdir. Produces figures 9,10
 6. frequencies.ipynb - processes FFT recordings and compares to theory - requires `FFT?.csv` files in workdir. Produces figures 11,12
 
